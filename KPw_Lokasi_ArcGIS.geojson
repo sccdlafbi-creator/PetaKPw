@@ -1,0 +1,603 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Samarinda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.500859776,
+          117.137995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Mataram"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.581018555,
+          116.1025231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Ambon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.694772225,
+          128.1843003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Jayapura"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.539051847,
+          140.7058033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Manokwari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.865572917,
+          134.0756296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Ternate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.787186483,
+          127.380726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Mamudju"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.677804409,
+          118.8896072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Palu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.889172063,
+          119.8700722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Tarakan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.321643708,
+          117.5744983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Palangkaraya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.214018024,
+          113.9255013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Banjarmasin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.323410359,
+          114.5921408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Denpasar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.667197144,
+          115.223113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Kupang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.17132208,
+          123.6062012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Balikpapan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.278886606,
+          116.8233091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Pontianak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.05981147,
+          109.3535303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Makassar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.134182564,
+          119.4141322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Manado"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.467733416,
+          124.8427939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Gorontalo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.535472951,
+          123.0774152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Tegal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.868101074,
+          109.1288025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Surabaya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.244654688,
+          112.738071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Cirebon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.718985704,
+          108.5721905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Banten"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.175996284,
+          106.1497671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Jakarta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.180254906,
+          106.8356902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Jember"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.178282191,
+          113.6793987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Yogyakarta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.802008431,
+          110.3660113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Purwokerto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.42204727,
+          109.2380077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Bandung"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.914291868,
+          107.6091609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Tasikmalaya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.326706831,
+          108.2256731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Solo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.570680108,
+          110.8292554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Semarang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.994715614,
+          110.4226473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Kediri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.814209762,
+          112.0139119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Malang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.981558919,
+          112.6314355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Jambi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.609273467,
+          103.5828037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Lhokseumawe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.18238444,
+          97.14117425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Palembang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.975616359,
+          104.7544638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.590758419,
+          98.67707703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Batam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.128264473,
+          104.0567437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Padang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.943039072,
+          100.3623246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Bengkulu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.790265366,
+          102.2531857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Sibolga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.747288715,
+          98.77538108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Pekanbaru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.514677512,
+          101.4469087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Pangkal Pinang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.148991804,
+          106.1570425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Pematangsiantar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.955607092,
+          99.05824057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Bandar Lampung"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.443467725,
+          105.2674045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "Banda Aceh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.557613015,
+          95.31713341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama_KPw": "KOPERBI IKN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9637536282922132,
+          1.16704432225866e+16
+        ]
+      }
+    }
+  ]
+}
